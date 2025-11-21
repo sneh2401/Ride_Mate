@@ -1,38 +1,23 @@
 import React from 'react';
 import { Box, Typography, Grid, Avatar, Stack, IconButton, useTheme } from '@mui/material';
 import { Facebook, Twitter, Instagram, LinkedIn, GitHub } from '@mui/icons-material';
-import akshat from "../assets/akshat.jpg"
-import kaustubh from "../assets/professional profile pic.jpg"
+import akshat from '../assets/akshat.jpg';
+import Sneh from '../assets/professional profile pic.jpg';
 
 const teamMembers = [
   {
-    name: 'KAUSTUBH AGRAWAL',
+    name: 'SNEH PATEL',
     role: 'FullStack',
     description: 'Code wizard focused on scalable systems and innovative backend solutions.',
-    image: kaustubh, // update with real path or use a hosted URL
+    image: Sneh, // update with real path or use a hosted URL
     socials: {
       //facebook: '#',
       //twitter: '#',
       //instagram: '#',
-      linkedin: 'https://www.linkedin.com/in/kaustubh-agrawal-50186a251/',
-      github: 'https://github.com/kaustubh0212'
+      linkedin: 'https://www.linkedin.com/in/snehpatel9/',
+      github: 'https://github.com/sneh2401',
     },
   },
-  
-  // {
-  //   name: 'AKSHAT CHAUDHARY',
-  //   role: 'Frontend and Web design',
-  //   description: 'Passionate about designing seamless digital experiences and building user-centric apps.',
-  //   image: akshat,
-  //   socials: {
-  //     //facebook: '#',
-  //     //twitter: '#',
-  //     //instagram: '#',
-  //     linkedin: 'https://www.linkedin.com/in/akshatt-choudhary-913a46265/',
-  //     github: 'https://github.com/Akshatt12-creator'
-  //   },
-  // },
-  
 ];
 
 const AboutUs = () => {
@@ -79,24 +64,14 @@ const AboutUs = () => {
               <Typography variant="h6" fontWeight="bold" color="black">
                 {member.name}
               </Typography>
-              <Typography
-                variant="subtitle2"
-                color="gray"
-                fontStyle="italic"
-                mb={2}
-              >
+              <Typography variant="subtitle2" color="gray" fontStyle="italic" mb={2}>
                 {member.role}
               </Typography>
-              <Typography
-                variant="body2"
-                color="black"
-                sx={{ opacity: 0.8, mb: 3 }}
-              >
+              <Typography variant="body2" color="black" sx={{ opacity: 0.8, mb: 3 }}>
                 {member.description}
               </Typography>
 
               <Stack direction="row" justifyContent="center" spacing={2}>
-               
                 <IconButton href={member.socials.linkedin} target="_blank">
                   <LinkedIn sx={{ color: '#000' }} />
                 </IconButton>
@@ -110,7 +85,7 @@ const AboutUs = () => {
       </Grid>
 
       <Typography variant="caption" color="gray" mt={8} display="block">
-        © 2025 | Built with ❤️ by Kaustubh Agrawal
+        © 2025 | Built with ❤️ by Sneh Patel
       </Typography>
     </Box>
   );
